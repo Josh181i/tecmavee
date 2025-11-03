@@ -1,0 +1,220 @@
+/* Dark Mode Styles */
+[data-theme='dark'] {
+    --primary: #ff4d4d; /* Un rojo más brillante para destacar en fondos oscuros */
+    --primary-dark: #ff3333;
+    --secondary: #aeb8c4; /* Un gris claro para texto secundario */
+    --light: #1a1a2e; /* Fondo principal muy oscuro */
+    --light-gray: #16213e; /* Un azul oscuro para secciones */
+    --medium-gray: #2c3e50; /* Bordes y elementos sutiles */
+    --dark: #e0e0e0; /* Texto principal claro */
+    --text: #c0c0c0; /* Texto secundario un poco más tenue */
+    --text-light: #888;
+    --shadow: 0 5px 15px rgba(0,0,0,0.3);
+    --transparent-bg: rgba(22, 33, 62, 0.8); /* Fondo de tarjeta oscuro y translúcido */
+    --transparent-overlay: rgba(0, 0, 0, 0.5);
+}
+
+/* Aplicar estilos oscuros a los elementos */
+[data-theme='dark'] body {
+    background: var(--light) !important;
+    color: var(--text);
+}
+
+[data-theme='dark'] .container,
+[data-theme='dark'] .section {
+    background: var(--light-gray) !important;
+}
+
+[data-theme='dark'] .header {
+    background: rgba(22, 33, 62, 0.9) !important;
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme='dark'] .brand .title {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+[data-theme='dark'] .menu > li > a {
+    color: var(--dark);
+}
+
+[data-theme='dark'] .menu > li > a:hover {
+    background: rgba(255, 77, 77, 0.1);
+    color: var(--primary);
+}
+
+[data-theme='dark'] .dropdown {
+    background: rgba(22, 33, 62, 0.95) !important;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme='dark'] .dropdown a {
+    color: var(--dark);
+}
+
+[data-theme='dark'] .dropdown a:hover {
+    background: rgba(255, 77, 77, 0.1);
+    color: var(--primary);
+}
+
+[data-theme='dark'] .hero {
+    background: var(--light-gray) !important;
+    color: var(--dark);
+}
+
+[data-theme='dark'] .hero-bg {
+    background: linear-gradient(135deg, rgba(255, 77, 77, 0.05) 0%, rgba(174, 184, 196, 0.05) 100%);
+}
+
+[data-theme='dark'] .hero-overlay {
+    background: var(--transparent-overlay) !important;
+}
+
+[data-theme='dark'] .hero-content h1,
+[data-theme='dark'] .hero-content p {
+    color: var(--dark);
+}
+
+[data-theme='dark'] .card,
+[data-theme='dark'] [class*="card"],
+[data-theme='dark'] .service-card, [data-theme='dark'] .feature-card, [data-theme='dark'] .testimonial-card, [data-theme='dark'] .product-card, [data-theme='dark'] .dashboard-card,
+[data-theme='dark'] .auth-card, [data-theme='dark'] .promo-card {
+    background: var(--transparent-bg) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: var(--text) !important;
+}
+
+[data-theme='dark'] .card:hover,
+[data-theme='dark'] [class*="card"]:hover {
+    background: rgba(22, 33, 62, 1) !important;
+    border-color: rgba(255, 77, 77, 0.5) !important;
+}
+
+[data-theme='dark'] h1, [data-theme='dark'] h2, [data-theme='dark'] h3 {
+    color: var(--dark);
+}
+
+[data-theme='dark'] h2::after {
+    background: var(--primary);
+}
+
+[data-theme='dark'] label {
+    color: var(--dark);
+}
+
+[data-theme='dark'] .input {
+    background: var(--transparent-bg) !important;
+    border-color: var(--medium-gray);
+    color: var(--dark);
+}
+
+[data-theme='dark'] .input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(255, 77, 77, 0.2);
+}
+
+[data-theme='dark'] .footer,
+[data-theme='dark'] .footer-v2 {
+    background: var(--light-gray) !important;
+    border-top-color: var(--medium-gray);
+}
+
+[data-theme='dark'] .footer h3, [data-theme='dark'] .footer-v2 h4 {
+    color: var(--dark);
+}
+
+[data-theme='dark'] .footer p, [data-theme='dark'] .footer a,
+[data-theme='dark'] .footer-v2 p, [data-theme='dark'] .footer-v2 a {
+    color: var(--text);
+}
+
+[data-theme='dark'] .footer a:hover,
+[data-theme='dark'] .footer-v2 .footer-list a:hover {
+    color: var(--primary);
+}
+
+[data-theme='dark'] .copyright {
+    border-top-color: var(--medium-gray);
+    color: var(--text-light);
+}
+
+[data-theme='dark'] .auth-container {
+    background: var(--light-gray) !important;
+}
+
+[data-theme='dark'] .auth-title {
+    color: var(--dark);
+}
+
+[data-theme='dark'] .auth-subtitle {
+    color: var(--text);
+}
+
+[data-theme='dark'] .role-info {
+    background: rgba(255, 77, 77, 0.05);
+    border-color: rgba(255, 77, 77, 0.2);
+    color: var(--text);
+}
+
+[data-theme='dark'] .role-info strong {
+    color: var(--primary);
+}
+
+[data-theme='dark'] .auth-footer {
+    color: var(--text);
+}
+
+[data-theme='dark'] .auth-footer a {
+    color: var(--primary);
+}
+
+[data-theme='dark'] .modal-content {
+    background-color: var(--light-gray);
+    border-color: var(--medium-gray);
+}
+
+[data-theme='dark'] .close-button {
+    color: var(--text);
+}
+
+[data-theme='dark'] .close-button:hover {
+    color: var(--primary);
+}
+
+[data-theme='dark'] .chat-window {
+    background: rgba(22, 33, 62, 0.95);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme='dark'] .chat-body {
+    background: var(--light);
+}
+
+[data-theme='dark'] .chat-message.bot {
+    background-color: var(--light-gray);
+    color: var(--text);
+    border: 1px solid var(--medium-gray);
+}
+
+[data-theme='dark'] .chat-footer {
+    background: var(--light);
+    border-top-color: var(--medium-gray);
+}
+
+[data-theme='dark'] .chat-footer input {
+    background: var(--light);
+    color: var(--dark);
+    border-color: var(--medium-gray);
+}
+
+[data-theme='dark'] .sidebar {
+    background-color: var(--light-gray) !important;
+    color: var(--text);
+}
+
+[data-theme='dark'] .topbar {
+    background-color: var(--light-gray) !important;
+    color: var(--text);
+}
